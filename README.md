@@ -1,24 +1,126 @@
-# 💫 About Me:
-Software Engineer with 5+ years of experience in enterprise application development across Java backend engineering, Spring Boot, REST APIs, microservices, and native Android development using Java. Experienced in SQL, PostgreSQL, JDBC, JPA, multithreading, offline-first data synchronisation, mobile-backend integration, and enterprise workflows. Familiar with Docker, CI/CD, API documentation, testing, and production troubleshooting. Seeking Java Backend Engineer, Backend Developer, or Spring Boot Developer opportunities in Bengaluru.
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · chetanbanakar</sub></p>
+<h1>Chetan Banakar</h1>
+<h2>Software Engineer</h2>
+<p>Backend Engineer with 5+ years building Java microservices and REST APIs for large-scale, mobile-first enterprise platforms. Specialises in offline-first sync, distributed workflows, and high-volume data processing. Proficient in Spring Boot, PostgreSQL, Docker, and CI/CD.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Bengaluru, India</sub></p>
+<p><a href="https://github.com/chetanbanakar">GitHub</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/https://chetanbanakar17/">LinkedIn</a> &nbsp;·&nbsp; <a href="mailto:chetanb2517@gmail.com">Email</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/166579377?v=4" width="180" alt="Chetan Banakar GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/chetan_b17) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chetanb2517@gmail.com) 
+<h2>What teams can evaluate quickly</h2>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![RxJS](https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white) ![Jenkins](https://img.shields.io/badge/jenkins-%232C5263.svg?style=for-the-badge&logo=jenkins&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![Apache Tomcat](https://img.shields.io/badge/apache%20tomcat-%23F8DC75.svg?style=for-the-badge&logo=apache-tomcat&logoColor=black) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![Couchbase](https://img.shields.io/badge/Couchbase-EA2328?style=for-the-badge&logo=couchbase&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Apache Subversion](https://img.shields.io/badge/subversion-%23809CC9.svg?style=for-the-badge&logo=subversion&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-%23Clojure?style=for-the-badge&logo=swagger&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![RabbitMQ](https://img.shields.io/badge/rabbitmq-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=chetanbanakar&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=chetanbanakar&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=chetanbanakar&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Software Engineer · Ezy-Day, Enterprise Field Service Management Platform · Ezy-Forms, Digital Forms Platform for Field Operations</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>8 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>16 contributions · 6 active days</p></td>
+</tr>
+</table>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=dark)
+<p><sub>Backend Engineer with 5+ years building Java microservices and REST APIs for large-scale, mobile-first enterprise platforms. Specialises in offline-first sync, distributed workflows, and high-volume data processing. Proficient in Spring Boot, PostgreSQL, Docker, and CI/CD.</sub></p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=chetanbanakar&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<h2>Proof at a glance</h2>
 
----
-[![](https://komarev.com/ghpvc/?username=chetanbanakar&icon=0&color=6)](https://visitcount.itsvg.in)
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>8</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>16</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=chetanbanakar"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Chetan Banakar GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&repos=chetanbanakar%2Fe-commerce-backend%2Cchetanbanakar%2FGoogle-Calendar-Android-app%2Cchetanbanakar%2FLEAMS_Ambulance-Booking%2Cchetanbanakar%2FPortfolio&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&repos=chetanbanakar%2Fe-commerce-backend%2Cchetanbanakar%2FGoogle-Calendar-Android-app%2Cchetanbanakar%2FLEAMS_Ambulance-Booking%2Cchetanbanakar%2FPortfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="Chetan Banakar selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/chetanbanakar/e-commerce-backend">e-commerce-backend</a></h3>
+<p>A production-ready, modular monolithic e-commerce backend built with Spring Boot 3.2.5 and Java 21 using domain-driven design principles. This project</p>
+<p><sub>Java · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/chetanbanakar/e-commerce-backend">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/chetanbanakar/Google-Calendar-Android-app">Google-Calendar-Android-app</a></h3><p>Google Calendar Android application using Java</p><p><sub>Open source · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/chetanbanakar/LEAMS_Ambulance-Booking">LEAMS_Ambulance-Booking</a></h3><p>A selected public project.</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/chetanbanakar/Portfolio">Portfolio</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Chetan Banakar technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>65% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>11% of public code</sub></td>
+<td width="20%" align="center"><strong>PHP</strong><br /><sub>11% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>9% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=chetanbanakar&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F166579377%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Chetan Banakar contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/chetanbanakar">GitHub</a><br /><a href="https://linkedin.com/in/https://chetanbanakar17/">LinkedIn</a><br /><a href="mailto:chetanb2517@gmail.com">Email</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Chetan Banakar · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=chetanbanakar">GitSkins</a></sub></p>
+
+## Experience
+
+<table>
+<tr><td width="34%" valign="top"><b>Saartha Labs Pvt Ltd — Software Engineer — Java Backend &amp; Microservices</b><br /><sub>03/2021 – Present</sub></td><td width="66%" valign="top"><ul><li>Designed Spring Boot microservices for enterprise field operations, enabling real-time coordination between distributed teams and backend systems.</li><li>Developed secure REST APIs handling high-volume data exchange between mobile clients and backend services, improving data sync reliability in low-connectivity environments by ~25%.</li><li>Built offline-first data synchronisation mechanisms with conflict detection and retry logic, reducing sync failures and data inconsistencies by ~30%.</li></ul></td></tr>
+</table>
+
+<b>Education</b>
+
+- BE - Computer Science and Engineering — GM Institute of Technology (2020)
+- Java Full Stack Development — JSpiders - Training &amp; Development Center (10/2020 – 03/2021)
